@@ -1,0 +1,15 @@
+# Level data: git clone https://github.com/google-deepmind/boxoban-levels data/boxoban-levels
+data/
+
+# Weights: weights.zip from the GitHub Release
+models/*/*/checkpoints/
+
+# New training runs
+runs/
+
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
